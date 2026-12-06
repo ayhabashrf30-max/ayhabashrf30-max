@@ -36,7 +36,7 @@
 | Project | Description | Live |
 |---|---|---|
 | **National Front Party Website** | Full multi-section website for an Egyptian political party | [Visit](https://elgabha-elwatanya-2.vercel.app) |
-| **Azker Pro** | Daily Islamic adhkar web app | [Visit](https://azkar-zeta.vercel.app) |
+| **Azkar** | Daily Islamic adhkar web app | [Visit](https://azkar-zeta.vercel.app) |
 | **Ibrahim Hagar** | Website of Quran reciter Ibrahim Ali Hagar | [Visit](https://hagar-black.vercel.app) |
 | **Sayed & Sara** | Interactive wedding e-invitation website | [Visit](https://sayed-sara-wedding.vercel.app) |
 | **Personal Portfolio** | My own profile website | [Visit](https://ehab-ashraf-profile.vercel.app) |
